@@ -42,6 +42,18 @@ public class Javier
 
 ---
 
+## 📊 Lenguajes más usados
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/lang-stats-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/lang-stats-light.svg">
+    <img src="assets/lang-stats-dark.svg" alt="Lenguajes más usados en mis repositorios" />
+  </picture>
+</p>
+
+---
+
 ## 🚀 Mis proyectos
 
 Aquí iré publicando mis ejercicios y proyectos a medida que aprenda. ¡Pronto habrá más por aquí! 🌱
