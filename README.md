@@ -8,8 +8,9 @@
 
 ## 🌱 Sobre mí
 
-Estoy en proceso de convertirme en desarrollador de software y acabo de empezar este camino. Me estoy formando en **C#**, SQL Server y Python, y uso GitHub para ir guardando lo que aprendo.
+Estoy en proceso de convertirme en **desarrollador de software** y acabo de empezar este camino. Me estoy formando en **C#**, **SQL Server** y **Python**, y uso GitHub para ir guardando lo que aprendo.
 
+```csharp
 public class Javier
 {
     public string Nombre => "Javier Ramos";
@@ -20,6 +21,7 @@ public class Javier
     public void Hoy() =>
         Console.WriteLine("Un poco mejor cada día 🚀");
 }
+```
 
 ---
 
@@ -33,10 +35,10 @@ public class Javier
 
 ## 📚 En qué estoy trabajando ahora
 
-🔹 Fundamentos de **C#** y programación orientada a objetos
-🔹 Bases de datos con SQL Server: consultas, joins y diseño de tablas
-🔹 Fundamentos de Python
-🔹 Git y GitHub para organizar mi código
+- 🔹 Fundamentos de **C#** y programación orientada a objetos
+- 🔹 Bases de datos con **SQL Server**: consultas, joins y diseño de tablas
+- 🔹 Fundamentos de **Python**
+- 🔹 **Git y GitHub** para organizar mi código
 
 ---
 
