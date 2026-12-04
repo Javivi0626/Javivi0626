@@ -1,50 +1,42 @@
-Update lang stats
- · YML
-name: Actualizar estadísticas de lenguajes
- 
+name: Update language stats
+
 on:
-  # Se ejecuta solo, cada 6 horas
   schedule:
     - cron: "0 */6 * * *"
-  # Botón "Run workflow" en la pestaña Actions
   workflow_dispatch:
-  # Se ejecuta al crear o cambiar estos archivos
   push:
     paths:
       - ".github/scripts/generate_lang_stats.py"
       - ".github/workflows/update-lang-stats.yml"
- 
+
 permissions:
   contents: write
- 
+
 jobs:
-  actualizar:
+  update:
     runs-on: ubuntu-latest
     steps:
-      - name: Descargar el repositorio
-        uses: actions/checkout@v4
- 
-      - name: Instalar Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
- 
-      - name: Generar los anillos
+
+      - name: Generate rings
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_USER: ${{ github.repository_owner }}
-          # Cambia a "repos" para calcular por cantidad de repositorios
           STATS_MODE: bytes
         run: python .github/scripts/generate_lang_stats.py
- 
-      - name: Guardar cambios (solo si hubo)
+
+      - name: Save changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/
           if git diff --cached --quiet; then
-            echo "Sin cambios en las estadísticas."
+            echo "No changes."
           else
-            git commit -m "chore: actualizar estadísticas de lenguajes"
+            git commit -m "chore: update language stats"
             git push
           fi
