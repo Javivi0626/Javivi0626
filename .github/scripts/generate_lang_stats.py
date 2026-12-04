@@ -35,12 +35,12 @@ CARPETA_SALIDA = Path("assets")
 
 # ───────────────────────── Colores de lenguajes ─────────────────────────
 COLORES = {
-    "C#": "#178600", "C": "#555555", "C++": "#f34b7d", "Python": "#3572A5",
+    "C#": "#A371F7", "C": "#555555", "C++": "#f34b7d", "Python": "#3572A5",
     "JavaScript": "#f1e05a", "TypeScript": "#3178c6", "HTML": "#e34c26",
     "CSS": "#563d7c", "SCSS": "#c6538c", "Java": "#b07219", "Kotlin": "#A97BFF",
     "Swift": "#F05138", "Go": "#00ADD8", "Rust": "#dea584", "PHP": "#4F5D95",
     "Ruby": "#701516", "Dart": "#00B4AB", "Shell": "#89e051",
-    "PowerShell": "#012456", "Batchfile": "#C1F12E", "TSQL": "#e38c00",
+    "PowerShell": "#012456", "Batchfile": "#C1F12E", "TSQL": "#FACC15", "SQL": "#FACC15",
     "PLpgSQL": "#336790", "Jupyter Notebook": "#DA5B0B", "Vue": "#41b883",
     "Lua": "#000080", "R": "#198CE7", "Visual Basic .NET": "#945db7",
 }
